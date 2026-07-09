@@ -4,8 +4,7 @@
 # IDE
 .idea/
 
-# Pythoncls
-
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
